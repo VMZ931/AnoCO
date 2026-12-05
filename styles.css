@@ -326,7 +326,9 @@ h2 { margin: 0; font-size: 30px; font-weight: 600; line-height: 1.2; }
   .hotline-strip-copy { padding: 3px 0 7px; }
   .hotline-strip h2 { font-size: 22px; }
   .hotline-action { min-height: 68px; }
+  .hotline-action b { font-size: clamp(15px, 4.5vw, 20px); }
   .hotline-actions { grid-template-columns: 1fr; }
+  .hotline-actions a { min-height: 64px; }
   .topic-section { padding: 54px 22px 58px; }
   h2 { font-size: 27px; }
   .topic-list { grid-template-columns: 1fr; border-bottom: 0; }
