@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=13" />
+    <link rel="stylesheet" href="styles.css?v=14" />
     <script src="call-config.js?v=2" defer></script>
     <script src="app.js?v=7" defer></script>
   </head>
@@ -65,6 +65,36 @@
           <button class="topic-button" type="button" data-topic="Finding support">
             <span class="topic-icon icon-lilac" aria-hidden="true">&#8594;</span><span>Finding support</span><span class="topic-arrow" aria-hidden="true">&#8594;</span>
           </button>
+          <button class="topic-button" type="button" data-topic="Academic concerns">
+            <span class="topic-icon icon-coral" aria-hidden="true">&#9998;</span><span>Academic concerns</span><span class="topic-arrow" aria-hidden="true">&#8594;</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="how-to-section" aria-labelledby="how-to-title">
+        <div class="how-to-inner">
+          <div class="how-to-heading">
+            <p class="eyebrow">QUICK GUIDE</p>
+            <h2 id="how-to-title">How to use AnoCo</h2>
+          </div>
+          <ol class="how-to-list">
+            <li class="how-to-step">
+              <span class="how-to-number" aria-hidden="true">01</span>
+              <div><h3>Choose a concern</h3><p>Choose a topic such as academic concerns, stress, anxiety, mood, or relationships. This will take you to the message form.</p></div>
+            </li>
+            <li class="how-to-step">
+              <span class="how-to-number" aria-hidden="true">02</span>
+              <div><h3>Write your message</h3><p>Type what you would like to ask. Your name, email, phone number, and grade or section are optional; you may leave them all blank.</p></div>
+            </li>
+            <li class="how-to-step">
+              <span class="how-to-number" aria-hidden="true">03</span>
+              <div><h3>Send it and keep the link</h3><p>Select “Send to a counselor” if message sending is enabled. After sending, save the private link to read replies. Anyone with the link can read and reply.</p></div>
+            </li>
+            <li class="how-to-step">
+              <span class="how-to-number" aria-hidden="true">04</span>
+              <div><h3>Call when a counselor is available</h3><p>Open “Talk to a counselor” to check whether a counselor is online. If one is available, select “Start an audio call” and allow microphone access.</p></div>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -75,7 +105,7 @@
           <p>Use this space to shape a question you might bring to a trusted adult or school counselor.</p>
           <div class="privacy-note">
             <span class="privacy-icon" aria-hidden="true">&#9673;</span>
-            <div><strong>Only send what you feel safe sharing.</strong><p>If sending is enabled, your topic and message go to the approved counselor inbox. After sending, you can return and reply using a private link; anyone with that link can read the conversation, so keep it safe. Contact details and grade or section are optional. This is not crisis support, and a response is not guaranteed.</p></div>
+            <div><strong>Only send what you feel safe sharing.</strong><p>Your name, email, phone number, and grade or section are optional; you may leave them all blank. If message sending is enabled, your topic, message, and any optional details you provide will go to the approved counselor inbox. Use the private link to return to the conversation; anyone with the link can read and reply. This is not crisis support, and an immediate response is not guaranteed.</p></div>
           </div>
           <div class="call-preview" aria-labelledby="call-title">
             <span class="call-icon" aria-hidden="true">&#9742;</span>
@@ -91,6 +121,7 @@
           <label for="topic-select">Choose a topic</label>
           <select id="topic-select" name="topic" required>
             <option value="" disabled selected>Choose a topic</option>
+            <option>Academic concerns</option>
             <option>Stress &amp; overwhelm</option>
             <option>Anxiety &amp; worry</option>
             <option>Mood &amp; motivation</option>
@@ -99,7 +130,7 @@
           </select>
 
           <fieldset class="optional-details">
-            <legend>Optional contact details</legend>
+            <legend>Optional contact details (you may leave all fields blank)</legend>
             <div class="optional-details-grid">
               <div>
                 <label for="student-name">Name or preferred name</label>
@@ -129,7 +160,12 @@
           <p class="form-result" id="form-result" role="status" aria-live="polite" hidden></p>
           <aside class="urgent-note" aria-labelledby="urgent-title">
             <strong id="urgent-title">Need help urgently?</strong>
-            <p>If you may be in immediate danger or might hurt yourself or someone else, tell a trusted adult now or contact local emergency services. AnoCo calls may be unavailable and are not crisis support.</p>
+            <p>If you may be in immediate danger or might hurt yourself or someone else, tell a trusted adult now or contact local emergency services. You can also call the National Center for Mental Health (NCMH) Crisis Hotline at <a href="tel:1553">1553</a>. <a href="https://ncmh.gov.ph/contact-us/" target="_blank" rel="noopener noreferrer">Check NCMH's current contact details</a>. AnoCo is not crisis support.</p>
+          </aside>
+          <aside class="support-resources" aria-labelledby="support-resources-title">
+            <strong id="support-resources-title">Other support options</strong>
+            <p><a href="https://ocra.pgh.gov.ph/" target="_blank" rel="noopener noreferrer">UP-PGH OCRA appointment portal</a> accepts outpatient appointment requests for PGH Manila and PGH New Clark City. PGH currently states that appointments and consultations are free; availability and service options can vary, so check the portal for current details.</p>
+            <p>PGH currently requires parent or guardian permission to register for patients aged 18 and under, and a parent or guardian to attend the appointment. OCRA registration asks for personal details, which are submitted to PGH, not AnoCo. Review the portal's requirements before proceeding.</p>
           </aside>
         </form>
         <section class="student-thread" id="student-thread" aria-labelledby="student-thread-title" hidden>

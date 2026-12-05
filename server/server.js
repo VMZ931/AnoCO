@@ -35,6 +35,7 @@ const counselors = new Map();
 const messages = new Map();
 const studentThreadLookup = new Map();
 const messageTopics = new Set([
+  'Academic concerns',
   'Stress & overwhelm',
   'Anxiety & worry',
   'Mood & motivation',
