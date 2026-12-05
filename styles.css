@@ -150,6 +150,21 @@ h2 { margin: 0; font-size: 30px; font-weight: 600; line-height: 1.2; }
 .urgent-note strong { display: block; margin-bottom: 4px; color: #713d31; font-size: 12px; }
 .urgent-note p { margin: 0; }
 .urgent-note a, .support-resources a { color: var(--green-deep); text-decoration: underline; text-underline-offset: 2px; font-weight: 700; }
+.hotline-strip { display: grid; grid-template-columns: 1fr minmax(220px, .8fr) minmax(220px, .8fr); align-items: stretch; gap: 10px; padding: 22px 7.2%; border-top: 1px solid #efbca9; border-bottom: 1px solid #efbca9; background: #fae8e1; }
+.hotline-strip-copy { align-self: center; }
+.hotline-strip-copy .eyebrow { margin: 0 0 3px; color: #713d31; }
+.hotline-strip h2 { margin: 0; font-size: 25px; }
+.hotline-action { display: flex; align-items: center; justify-content: space-between; min-height: 78px; gap: 12px; padding: 13px 16px; border: 1px solid #e5aa95; border-radius: 6px; color: #713d31; background: #fffaf7; }
+.hotline-action:hover, .hotline-action:focus-visible { border-color: #713d31; background: white; }
+.hotline-action span { display: grid; gap: 3px; }
+.hotline-action strong { font-size: 12px; }
+.hotline-action small { color: #7d6259; font-size: 10px; line-height: 1.35; }
+.hotline-action b { flex: none; font-size: 20px; }
+.hotline-action b span { display: inline; }
+.hotline-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.hotline-actions a { display: flex; align-items: center; justify-content: space-between; min-height: 58px; padding: 10px 12px; border: 1px solid #e5aa95; border-radius: 5px; color: #713d31; background: #fffaf7; }
+.hotline-actions a span { font-size: 10px; }
+.hotline-actions a strong { font-size: 16px; }
 .support-resources { margin-top: 17px; padding-top: 15px; border-top: 1px solid #d6e1d7; color: var(--muted); font-size: 11px; line-height: 1.7; }
 .support-resources > strong { color: var(--ink); font-size: 12px; }
 .support-resources p { margin: 7px 0 0; }
@@ -307,6 +322,11 @@ h2 { margin: 0; font-size: 30px; font-weight: 600; line-height: 1.2; }
   .hero-photo img { height: 250px; }
   .hero-photo figcaption { right: -8px; bottom: 12px; max-width: 238px; padding: 12px; font-size: 11px; }
   .hero-index { display: none; }
+  .hotline-strip { grid-template-columns: 1fr; gap: 8px; padding: 18px 22px 22px; }
+  .hotline-strip-copy { padding: 3px 0 7px; }
+  .hotline-strip h2 { font-size: 22px; }
+  .hotline-action { min-height: 68px; }
+  .hotline-actions { grid-template-columns: 1fr; }
   .topic-section { padding: 54px 22px 58px; }
   h2 { font-size: 27px; }
   .topic-list { grid-template-columns: 1fr; border-bottom: 0; }
